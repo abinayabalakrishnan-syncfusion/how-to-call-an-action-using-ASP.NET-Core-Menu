@@ -1,4 +1,4 @@
-# how-to-call-an-action-using-ASP.NET-Core-Menu
+# How-to-call-an-action-using-ASP.NET-Core-Menu
 
 **Repository Description**  
 This repository contains an ASP.NET Core sample that demonstrates how to call a server‑side action using the Syncfusion ASP.NET Core Menu component within a web application.
